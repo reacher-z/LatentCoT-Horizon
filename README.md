@@ -130,6 +130,7 @@ ___
 | **LLM Pretraining with Continuous Concepts** |arXiv | Feb 2025 | [Paper](https://arxiv.org/pdf/2502.08524?) - [Code](https://github.com/facebookresearch/RAM/tree/main/projects/cocomix) |
 | **Pretraining Language Models to Ponder in Continuous Space** |arXiv | May 2025 | [Paper](https://arxiv.org/abs/2505.20674) - [Code](https://github.com/LUMIA-Group/PonderingLM) |
 | **Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation** |arXiv | Jul 2025 | [Paper](https://arxiv.org/pdf/2507.10524) - [Code](https://github.com/raymin0223/mixture_of_recursions) |
+| **LEV: Thinking Fast and Deep with Looped Decision Models** | arXiv | Oct 2026 | [Paper](https://arxiv.org/abs/2610.20951) - [Code](https://github.com/OpenLAIR/lev) |
 
 
 
